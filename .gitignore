@@ -1,0 +1,62 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Jupyter runtime files
+.jupyter/
+
+# Python testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data files (optional - uncomment if you don't want to commit datasets)
+# data/
+# *.csv
+# *.xlsx
+# *.parquet
+# *.json
+
+# Model files (optional)
+# *.pkl
+# *.joblib
+# *.h5
+# *.onnx
+
+# Notebook outputs (optional)
+# Remove outputs before committing if preferred
+# *.ipynb
